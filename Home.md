@@ -4,6 +4,6 @@ Please select a language
 
 ***
 
-Deutsch
+![DEUTSCHES WIKI](http://swipy.de/images/flags/de.png)
 
-![DEUTSCHES WIKI](https://www.uni-marburg.de/sprachenzentrum/gif/flaggen/deutschland)
+![ENGLISH WIKI](http://swipy.de/images/flags/gb.png)
